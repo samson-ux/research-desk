@@ -12,7 +12,11 @@
  "risk_scale": 1.0,
  "reviews_done": [
   "09:32",
-  "10:32"
+  "10:32",
+  "11:32",
+  "12:32",
+  "13:32",
+  "14:32"
  ],
  "no_trigger_reviews": {},
  "hourly": [
@@ -33,21 +37,48 @@
    "open": 0,
    "trades": 0,
    "changes": 0
+  },
+  {
+   "time": "12:32",
+   "equity": 959.23,
+   "cash": 959.23,
+   "realized": 0.0,
+   "open": 0,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "13:32",
+   "equity": 959.23,
+   "cash": 959.23,
+   "realized": 0.0,
+   "open": 0,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "14:32",
+   "equity": 959.23,
+   "cash": 959.23,
+   "realized": 0.0,
+   "open": 0,
+   "trades": 0,
+   "changes": 0
   }
  ],
  "last_prices": {
-  "NVDA": 151.0449981689453,
-  "AMD": 487.8999938964844,
-  "SHOP": 142.27000427246094,
-  "PANW": 473.39080810546875,
-  "CRWD": 276.96868896484375,
-  "MSFT": 469.32000732421875,
-  "TSLA": 427.4100036621094,
-  "MSTR": 72.33000183105469,
-  "AFRM": 64.30000305175781,
-  "UAL": 108.73999786376953,
-  "XOM": 161.6699981689453,
-  "OXY": 55.14500045776367,
+  "NVDA": 150.57000732421875,
+  "AMD": 490.42999267578125,
+  "SHOP": 140.9199981689453,
+  "PANW": 461.9649963378906,
+  "CRWD": 271.5799865722656,
+  "MSFT": 467.07000732421875,
+  "TSLA": 424.760009765625,
+  "MSTR": 70.93000030517578,
+  "AFRM": 64.11000061035156,
+  "UAL": 108.91999816894531,
+  "XOM": 161.4250030517578,
+  "OXY": 55.0099983215332,
   "UBER": 64.90499877929688,
   "HOOD": 73.38259887695312,
   "ARM": 180.41000366210938,
@@ -56,18 +87,18 @@
   "INTC": 63.17129898071289,
   "JNJ": 263.2200012207031,
   "META": 632.1699829101562,
-  "SPY": 739.6950073242188,
-  "QQQ": 673.6099853515625,
-  "XLK": 167.78500366210938,
-  "XLF": 56.54499816894531,
-  "XLE": 63.01499938964844,
-  "XLV": 181.49000549316406,
-  "XLY": 120.95999908447266,
-  "XLI": 172.83999633789062,
-  "SMH": 469.5400085449219
+  "SPY": 739.0399780273438,
+  "QQQ": 672.1099853515625,
+  "XLK": 167.0800018310547,
+  "XLF": 56.6150016784668,
+  "XLE": 62.81999969482422,
+  "XLV": 182.5449981689453,
+  "XLY": 120.73999786376953,
+  "XLI": 172.35000610351562,
+  "SMH": 469.2200012207031
  },
  "errors": 0,
- "loops": 129,
+ "loops": 290,
  "started": "2026-12-03T09:20:50.434520-06:00",
  "stalls": [
   {
@@ -78,21 +109,30 @@
     "R8"
    ],
    "startup": true
+  },
+  {
+   "start": "11:29",
+   "end": "12:20",
+   "minutes": 50.9,
+   "missed_windows": []
   }
  ],
  "missed_entry_window": true,
- "last_loop_ct": "2026-12-03T11:29:11.673001-06:00",
+ "last_loop_ct": "2026-12-03T14:59:05.357945-06:00",
  "startup_warnings": [
-  "STARTUP: Job A started at 2026-12-03 09:21:11 CST, after its entry window opened at 08:20 CT. No backfill of missed entry windows."
+  "STARTUP: Job A started at 2026-12-03 09:21:11 CST, after its entry window opened at 08:20 CT. No backfill of missed entry windows.",
+  "STARTUP: Job B started at 2026-12-03 12:20:05 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
  ],
- "job": "A",
+ "job": "B",
  "jobs_seen": [
-  "A"
+  "A",
+  "B"
  ],
  "yahoo_blocked": false,
  "paper_only": true,
- "last_update": "2026-12-03T11:30:11.673180-06:00",
+ "last_update": "2026-12-03T15:00:12.816678-06:00",
  "pending_setups": [],
  "seen5": {},
- "job_a_complete": true
+ "job_a_complete": true,
+ "job_b_complete": true
 }

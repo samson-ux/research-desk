@@ -2,20 +2,20 @@
 
 No broker. No orders. No real money. Prices are Yahoo chart bars only.
 
-Interim report — this session is not finalized yet.
-
 Day P&L: $+0.00 (+0.000%)  |  equity $959.23 -> $959.23
 Trades: 0  wins: 0  win rate: 0%
-Rules version (day): 6  mode: LIVE-PAPER  job: A  jobs: ['A']  halted: False
+Rules version (day): 6  mode: LIVE-PAPER  job: B  jobs: ['A', 'B']  halted: False
 Open positions at report time: 0
 
 ## Startup
 
 - STARTUP: Job A started at 2026-12-03 09:21:11 CST, after its entry window opened at 08:20 CT. No backfill of missed entry windows.
+- STARTUP: Job B started at 2026-12-03 12:20:05 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows.
 
 ## Stall / missed window (no backfill)
 
 - STALL: None min gap (startup–09:21 CT) missed_windows=['R8']
+- STALL: 50.9 min gap (11:29–12:20 CT) missed_windows=[]
 - missed_entry_window: True
 
 ## Trades
@@ -30,7 +30,7 @@ None.
 
 ## Cumulative paper account
 
-Sessions: 36  start $1000.00 -> $959.23  total P&L $-40.77 (-4.077%)
+Sessions: 37  start $1000.00 -> $959.23  total P&L $-40.77 (-4.077%)
 Cumulative trades: 108  wins: 49  win rate: 45%
 - 2026-10-08: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-09: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
@@ -68,6 +68,7 @@ Cumulative trades: 108  wins: 49  win rate: 45%
 - 2026-11-27: $+7.52 (+0.785%)  trades=2 wins=2  end=$965.73  rules_v=6
 - 2026-12-01: $-7.46 (-0.772%)  trades=3 wins=1  end=$958.27  rules_v=6
 - 2026-12-02: $+0.96 (+0.100%)  trades=3 wins=2  end=$959.23  rules_v=6
+- 2026-12-03: $+0.00 (+0.000%)  trades=0 wins=0  end=$959.23  rules_v=6
 
 ## Per-rule cumulative (separate buckets)
 
