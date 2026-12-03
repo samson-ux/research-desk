@@ -1,0 +1,98 @@
+{
+ "session_date": "2026-12-03",
+ "mode": "LIVE-PAPER",
+ "cash": 959.2298,
+ "equity": 959.2298,
+ "realized_pnl": 0.0,
+ "positions": {},
+ "closed": [],
+ "entries": {},
+ "last_stop_ts": {},
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:32",
+   "equity": 959.23,
+   "cash": 959.23,
+   "realized": 0.0,
+   "open": 0,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 959.23,
+   "cash": 959.23,
+   "realized": 0.0,
+   "open": 0,
+   "trades": 0,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 151.0449981689453,
+  "AMD": 487.8999938964844,
+  "SHOP": 142.27000427246094,
+  "PANW": 473.39080810546875,
+  "CRWD": 276.96868896484375,
+  "MSFT": 469.32000732421875,
+  "TSLA": 427.4100036621094,
+  "MSTR": 72.33000183105469,
+  "AFRM": 64.30000305175781,
+  "UAL": 108.73999786376953,
+  "XOM": 161.6699981689453,
+  "OXY": 55.14500045776367,
+  "UBER": 64.90499877929688,
+  "HOOD": 73.38259887695312,
+  "ARM": 180.41000366210938,
+  "ABNB": 182.1649932861328,
+  "SOFI": 13.575699806213379,
+  "INTC": 63.17129898071289,
+  "JNJ": 263.2200012207031,
+  "META": 632.1699829101562,
+  "SPY": 739.6950073242188,
+  "QQQ": 673.6099853515625,
+  "XLK": 167.78500366210938,
+  "XLF": 56.54499816894531,
+  "XLE": 63.01499938964844,
+  "XLV": 181.49000549316406,
+  "XLY": 120.95999908447266,
+  "XLI": 172.83999633789062,
+  "SMH": 469.5400085449219
+ },
+ "errors": 0,
+ "loops": 129,
+ "started": "2026-12-03T09:20:50.434520-06:00",
+ "stalls": [
+  {
+   "start": "startup",
+   "end": "09:21",
+   "minutes": null,
+   "missed_windows": [
+    "R8"
+   ],
+   "startup": true
+  }
+ ],
+ "missed_entry_window": true,
+ "last_loop_ct": "2026-12-03T11:29:11.673001-06:00",
+ "startup_warnings": [
+  "STARTUP: Job A started at 2026-12-03 09:21:11 CST, after its entry window opened at 08:20 CT. No backfill of missed entry windows."
+ ],
+ "job": "A",
+ "jobs_seen": [
+  "A"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-03T11:30:11.673180-06:00",
+ "pending_setups": [],
+ "seen5": {},
+ "job_a_complete": true
+}
