@@ -1,13 +1,65 @@
 {
  "session_date": "2026-12-03",
  "mode": "LIVE-PAPER",
- "cash": 959.2298,
- "equity": 959.2298,
- "realized_pnl": 0.0,
+ "cash": 955.5850213950935,
+ "equity": 955.585,
+ "realized_pnl": -3.6447786049065596,
  "positions": {},
- "closed": [],
- "entries": {},
- "last_stop_ts": {},
+ "closed": [
+  {
+   "ticker": "TSLA",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 1.986745856726078,
+   "r": 0.5222951376216476,
+   "reason": "TARGET",
+   "hold_min": 13.0,
+   "entry_time": "08:35:16",
+   "exit_time": "08:49:06",
+   "entry": 421.88084843444824,
+   "exit": 424.3777013397217,
+   "shares": 0.7957,
+   "notional": 335.69059109929043
+  },
+  {
+   "ticker": "OXY",
+   "side": "long",
+   "rule": "R8",
+   "pnl": -2.778571921279313,
+   "r": -1.0540950078275908,
+   "reason": "STOP",
+   "hold_min": 67.0,
+   "entry_time": "08:35:16",
+   "exit_time": "09:42:32",
+   "entry": 55.68782984733581,
+   "exit": 55.15023249389104,
+   "shares": 5.1685,
+   "notional": 287.8225485659551
+  },
+  {
+   "ticker": "XOM",
+   "side": "long",
+   "rule": "R8",
+   "pnl": -2.8529525403533245,
+   "r": -0.7407808570271277,
+   "reason": "EOD_FLATTEN_1455",
+   "hold_min": 380.0,
+   "entry_time": "08:35:16",
+   "exit_time": "14:55:39",
+   "entry": 162.74733336639403,
+   "exit": 161.36428482055666,
+   "shares": 2.0628,
+   "notional": 335.71519926819764
+  }
+ ],
+ "entries": {
+  "TSLA|R8": 1,
+  "XOM|R8": 1,
+  "OXY|R8": 1
+ },
+ "last_stop_ts": {
+  "OXY": 1796312520
+ },
  "halted": false,
  "risk_scale": 1.0,
  "reviews_done": [
@@ -21,72 +73,69 @@
  "no_trigger_reviews": {},
  "hourly": [
   {
-   "time": "09:32",
-   "equity": 959.23,
-   "cash": 959.23,
-   "realized": 0.0,
-   "open": 0,
-   "trades": 0,
+   "time": "10:34",
+   "equity": 957.16,
+   "cash": 622.72,
+   "realized": -0.79,
+   "open": 1,
+   "trades": 2,
    "changes": 0
   },
   {
-   "time": "10:32",
-   "equity": 959.23,
-   "cash": 959.23,
-   "realized": 0.0,
-   "open": 0,
-   "trades": 0,
+   "time": "11:32",
+   "equity": 956.3,
+   "cash": 622.72,
+   "realized": -0.79,
+   "open": 1,
+   "trades": 2,
    "changes": 0
   },
   {
-   "time": "12:32",
-   "equity": 959.23,
-   "cash": 959.23,
-   "realized": 0.0,
-   "open": 0,
-   "trades": 0,
+   "time": "12:35",
+   "equity": 957.42,
+   "cash": 622.72,
+   "realized": -0.79,
+   "open": 1,
+   "trades": 2,
    "changes": 0
   },
   {
    "time": "13:32",
-   "equity": 959.23,
-   "cash": 959.23,
-   "realized": 0.0,
-   "open": 0,
-   "trades": 0,
+   "equity": 957.43,
+   "cash": 622.72,
+   "realized": -0.79,
+   "open": 1,
+   "trades": 2,
    "changes": 0
   },
   {
    "time": "14:32",
-   "equity": 959.23,
-   "cash": 959.23,
-   "realized": 0.0,
-   "open": 0,
-   "trades": 0,
+   "equity": 955.97,
+   "cash": 622.72,
+   "realized": -0.79,
+   "open": 1,
+   "trades": 2,
    "changes": 0
   }
  ],
  "last_prices": {
-  "NVDA": 150.57000732421875,
-  "AMD": 490.42999267578125,
-  "SHOP": 140.9199981689453,
+  "NVDA": 150.47000122070312,
+  "AMD": 490.2900085449219,
+  "SHOP": 140.92999267578125,
   "PANW": 461.9649963378906,
   "CRWD": 271.5799865722656,
   "MSFT": 467.07000732421875,
-  "TSLA": 424.760009765625,
+  "TSLA": 424.6549987792969,
   "MSTR": 70.93000030517578,
   "AFRM": 64.11000061035156,
   "UAL": 108.91999816894531,
-  "XOM": 161.4250030517578,
   "OXY": 55.0099983215332,
-  "UBER": 64.90499877929688,
-  "HOOD": 73.38259887695312,
-  "ARM": 180.41000366210938,
-  "ABNB": 182.1649932861328,
-  "SOFI": 13.575699806213379,
-  "INTC": 63.17129898071289,
-  "JNJ": 263.2200012207031,
-  "META": 632.1699829101562,
+  "SOFI": 13.484999656677246,
+  "C": 117.68499755859375,
+  "ABNB": 182.17999267578125,
+  "ADBE": 217.7899932861328,
+  "HAL": 31.59000015258789,
+  "MU": 760.7999877929688,
   "SPY": 739.0399780273438,
   "QQQ": 672.1099853515625,
   "XLK": 167.0800018310547,
@@ -95,33 +144,112 @@
   "XLV": 182.5449981689453,
   "XLY": 120.73999786376953,
   "XLI": 172.35000610351562,
-  "SMH": 469.2200012207031
+  "SMH": 469.2200012207031,
+  "XOM": 161.4250030517578,
+  "RBLX": 57.13999938964844,
+  "SLB": 49.150001525878906
  },
  "errors": 0,
- "loops": 290,
- "started": "2026-12-03T09:20:50.434520-06:00",
+ "loops": 241,
+ "started": "2026-12-03T08:05:44.588816-06:00",
  "stalls": [
   {
-   "start": "startup",
-   "end": "09:21",
-   "minutes": null,
+   "start": "08:36",
+   "end": "08:44",
+   "minutes": 8.8,
    "missed_windows": [
     "R8"
-   ],
-   "startup": true
+   ]
   },
   {
-   "start": "11:29",
-   "end": "12:20",
-   "minutes": 50.9,
+   "start": "08:58",
+   "end": "09:17",
+   "minutes": 18.6,
+   "missed_windows": []
+  },
+  {
+   "start": "09:32",
+   "end": "09:39",
+   "minutes": 6.8,
+   "missed_windows": []
+  },
+  {
+   "start": "09:53",
+   "end": "10:09",
+   "minutes": 16.1,
+   "missed_windows": []
+  },
+  {
+   "start": "10:24",
+   "end": "10:34",
+   "minutes": 9.9,
+   "missed_windows": []
+  },
+  {
+   "start": "10:48",
+   "end": "10:54",
+   "minutes": 6.1,
+   "missed_windows": []
+  },
+  {
+   "start": "11:08",
+   "end": "11:24",
+   "minutes": 15.7,
+   "missed_windows": []
+  },
+  {
+   "start": "11:48",
+   "end": "12:04",
+   "minutes": 16.0,
+   "missed_windows": []
+  },
+  {
+   "start": "12:18",
+   "end": "12:34",
+   "minutes": 16.2,
+   "missed_windows": []
+  },
+  {
+   "start": "12:49",
+   "end": "12:59",
+   "minutes": 9.6,
+   "missed_windows": []
+  },
+  {
+   "start": "13:13",
+   "end": "13:29",
+   "minutes": 16.0,
+   "missed_windows": []
+  },
+  {
+   "start": "13:43",
+   "end": "13:53",
+   "minutes": 10.3,
+   "missed_windows": []
+  },
+  {
+   "start": "14:08",
+   "end": "14:19",
+   "minutes": 10.9,
+   "missed_windows": []
+  },
+  {
+   "start": "14:33",
+   "end": "14:41",
+   "minutes": 8.0,
+   "missed_windows": []
+  },
+  {
+   "start": "14:55",
+   "end": "14:59",
+   "minutes": 4.1,
    "missed_windows": []
   }
  ],
  "missed_entry_window": true,
- "last_loop_ct": "2026-12-03T14:59:05.357945-06:00",
+ "last_loop_ct": "2026-12-03T14:59:35.325373-06:00",
  "startup_warnings": [
-  "STARTUP: Job A started at 2026-12-03 09:21:11 CST, after its entry window opened at 08:20 CT. No backfill of missed entry windows.",
-  "STARTUP: Job B started at 2026-12-03 12:20:05 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
+  "STARTUP: Job B started at 2026-12-03 11:30:35 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
  ],
  "job": "B",
  "jobs_seen": [
@@ -130,9 +258,30 @@
  ],
  "yahoo_blocked": false,
  "paper_only": true,
- "last_update": "2026-12-03T15:00:12.816678-06:00",
+ "last_update": "2026-12-03T15:00:44.989171-06:00",
  "pending_setups": [],
- "seen5": {},
+ "seen5": {
+  "NVDA|R8": 1796308200,
+  "AMD|R8": 1796308200,
+  "SHOP|R8": 1796308200,
+  "PANW|R8": 1796308200,
+  "CRWD|R8": 1796308200,
+  "MSFT|R8": 1796308200,
+  "TSLA|R8": 1796308200,
+  "MSTR|R8": 1796308200,
+  "AFRM|R8": 1796308200,
+  "UAL|R8": 1796308200,
+  "XOM|R8": 1796308200,
+  "OXY|R8": 1796308200,
+  "SOFI|R8": 1796308200,
+  "C|R8": 1796308200,
+  "ABNB|R8": 1796308200,
+  "RBLX|R8": 1796308200,
+  "SLB|R8": 1796308200,
+  "ADBE|R8": 1796308200,
+  "HAL|R8": 1796308200,
+  "MU|R8": 1796308200
+ },
  "job_a_complete": true,
  "job_b_complete": true
 }

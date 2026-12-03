@@ -2,36 +2,50 @@
 
 No broker. No orders. No real money. Prices are Yahoo chart bars only.
 
-Day P&L: $+0.00 (+0.000%)  |  equity $959.23 -> $959.23
-Trades: 0  wins: 0  win rate: 0%
+Day P&L: $-3.64 (-0.380%)  |  equity $959.23 -> $955.59
+Trades: 3  wins: 1  win rate: 33%
 Rules version (day): 6  mode: LIVE-PAPER  job: B  jobs: ['A', 'B']  halted: False
 Open positions at report time: 0
 
 ## Startup
 
-- STARTUP: Job A started at 2026-12-03 09:21:11 CST, after its entry window opened at 08:20 CT. No backfill of missed entry windows.
-- STARTUP: Job B started at 2026-12-03 12:20:05 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows.
+- STARTUP: Job B started at 2026-12-03 11:30:35 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows.
 
 ## Stall / missed window (no backfill)
 
-- STALL: None min gap (startup–09:21 CT) missed_windows=['R8']
-- STALL: 50.9 min gap (11:29–12:20 CT) missed_windows=[]
+- STALL: 8.8 min gap (08:36–08:44 CT) missed_windows=['R8']
+- STALL: 18.6 min gap (08:58–09:17 CT) missed_windows=[]
+- STALL: 6.8 min gap (09:32–09:39 CT) missed_windows=[]
+- STALL: 16.1 min gap (09:53–10:09 CT) missed_windows=[]
+- STALL: 9.9 min gap (10:24–10:34 CT) missed_windows=[]
+- STALL: 6.1 min gap (10:48–10:54 CT) missed_windows=[]
+- STALL: 15.7 min gap (11:08–11:24 CT) missed_windows=[]
+- STALL: 16.0 min gap (11:48–12:04 CT) missed_windows=[]
+- STALL: 16.2 min gap (12:18–12:34 CT) missed_windows=[]
+- STALL: 9.6 min gap (12:49–12:59 CT) missed_windows=[]
+- STALL: 16.0 min gap (13:13–13:29 CT) missed_windows=[]
+- STALL: 10.3 min gap (13:43–13:53 CT) missed_windows=[]
+- STALL: 10.9 min gap (14:08–14:19 CT) missed_windows=[]
+- STALL: 8.0 min gap (14:33–14:41 CT) missed_windows=[]
+- STALL: 4.1 min gap (14:55–14:59 CT) missed_windows=[]
 - missed_entry_window: True
 
 ## Trades
 
-None.
+- 08:35:16->08:49:06  long TSLA  rule=R8  pnl=$1.99  R=0.52  exit=TARGET  hold=13.0m
+- 08:35:16->09:42:32  long OXY  rule=R8  pnl=$-2.78  R=-1.05  exit=STOP  hold=67.0m
+- 08:35:16->14:55:39  long XOM  rule=R8  pnl=$-2.85  R=-0.74  exit=EOD_FLATTEN_1455  hold=380.0m
 
 ## Per-rule this session
 
 | rule | experimental | trades | wins | P&L |
 |---|---|---|---|---|
-| R8 | False | 0 | 0 | 0.00 |
+| R8 | False | 3 | 1 | -3.64 |
 
 ## Cumulative paper account
 
-Sessions: 37  start $1000.00 -> $959.23  total P&L $-40.77 (-4.077%)
-Cumulative trades: 108  wins: 49  win rate: 45%
+Sessions: 37  start $1000.00 -> $955.59  total P&L $-44.41 (-4.441%)
+Cumulative trades: 111  wins: 50  win rate: 45%
 - 2026-10-08: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-09: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-12: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=4
@@ -68,13 +82,13 @@ Cumulative trades: 108  wins: 49  win rate: 45%
 - 2026-11-27: $+7.52 (+0.785%)  trades=2 wins=2  end=$965.73  rules_v=6
 - 2026-12-01: $-7.46 (-0.772%)  trades=3 wins=1  end=$958.27  rules_v=6
 - 2026-12-02: $+0.96 (+0.100%)  trades=3 wins=2  end=$959.23  rules_v=6
-- 2026-12-03: $+0.00 (+0.000%)  trades=0 wins=0  end=$959.23  rules_v=6
+- 2026-12-03: $-3.64 (-0.380%)  trades=3 wins=1  end=$955.59  rules_v=6
 
 ## Per-rule cumulative (separate buckets)
 
 - R6 EXPERIMENTAL: n=8 wins=2 wr=25%  pnl=$-2.56  avgR=-0.4665  sessions=['2026-10-15', '2026-10-19', '2026-10-20']
 - R7 EXPERIMENTAL: n=13 wins=4 wr=31%  pnl=$-2.63  avgR=-0.3701  sessions=['2026-10-15', '2026-10-16']
-- R8: n=76 wins=40 wr=53%  pnl=$-23.81  avgR=-0.069  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02']
+- R8: n=79 wins=41 wr=52%  pnl=$-27.46  avgR=-0.0825  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-03']
 - NR7 EXPERIMENTAL: n=11 wins=3 wr=27%  pnl=$-11.77  avgR=-0.3096  sessions=['2026-10-16', '2026-10-19', '2026-10-20']
 
 Paper only.
