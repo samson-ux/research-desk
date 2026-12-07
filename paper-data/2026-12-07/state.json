@@ -1,0 +1,194 @@
+{
+ "session_date": "2026-12-07",
+ "mode": "LIVE-PAPER",
+ "cash": 946.5188418965886,
+ "equity": 946.5188,
+ "realized_pnl": -3.3204581034112888,
+ "positions": {},
+ "closed": [
+  {
+   "ticker": "AFRM",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 2.3288450068748725,
+   "r": 0.4027027461966016,
+   "reason": "TARGET",
+   "hold_min": 9.0,
+   "entry_time": "08:35:20",
+   "exit_time": "08:44:20",
+   "entry": 62.43120152664184,
+   "exit": 62.86855152511597,
+   "shares": 5.3249,
+   "notional": 332.4399050092152
+  },
+  {
+   "ticker": "RIVN",
+   "side": "long",
+   "rule": "R8",
+   "pnl": -5.649303110286161,
+   "r": -1.0298002124959904,
+   "reason": "STOP",
+   "hold_min": 174.0,
+   "entry_time": "08:35:20",
+   "exit_time": "11:30:05",
+   "entry": 12.180086786270142,
+   "exit": 11.973107116368839,
+   "shares": 27.294,
+   "notional": 332.4432887444573
+  }
+ ],
+ "entries": {
+  "AFRM|R8": 1,
+  "RIVN|R8": 1
+ },
+ "last_stop_ts": {
+  "RIVN": 1796664540
+ },
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32",
+  "11:32",
+  "12:32",
+  "13:32",
+  "14:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:32",
+   "equity": 950.66,
+   "cash": 619.72,
+   "realized": 2.33,
+   "open": 1,
+   "trades": 1,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 947.94,
+   "cash": 619.72,
+   "realized": 2.33,
+   "open": 1,
+   "trades": 1,
+   "changes": 0
+  },
+  {
+   "time": "11:32",
+   "equity": 946.52,
+   "cash": 946.52,
+   "realized": -3.32,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "12:32",
+   "equity": 946.52,
+   "cash": 946.52,
+   "realized": -3.32,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "13:32",
+   "equity": 946.52,
+   "cash": 946.52,
+   "realized": -3.32,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "14:32",
+   "equity": 946.52,
+   "cash": 946.52,
+   "realized": -3.32,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 130.9149932861328,
+  "AMD": 429.1650085449219,
+  "SHOP": 147.13499450683594,
+  "PANW": 455.2699890136719,
+  "CRWD": 245.5500030517578,
+  "MSFT": 458.3699951171875,
+  "TSLA": 368.86248779296875,
+  "MSTR": 65.1500015258789,
+  "AFRM": 62.90999984741211,
+  "ARM": 153.9199981689453,
+  "LRCX": 190.42999267578125,
+  "RIOT": 17.579999923706055,
+  "RIVN": 11.835000038146973,
+  "META": 650.739990234375,
+  "QQQ": 644.0999755859375,
+  "SMH": 423.67498779296875,
+  "UAL": 101.96499633789062,
+  "XOM": 161.96499633789062,
+  "OXY": 54.5,
+  "ORCL": 94.7750015258789,
+  "ANET": 191.10000610351562,
+  "CAT": 563.7150268554688,
+  "SPY": 720.8309936523438,
+  "XLK": 157.22189331054688,
+  "XLF": 56.23500061035156,
+  "XLE": 62.474998474121094,
+  "XLV": 185.22999572753906,
+  "XLY": 117.32319641113281,
+  "XLI": 166.8249969482422
+ },
+ "errors": 0,
+ "loops": 389,
+ "started": "2026-12-07T08:08:42.172271-06:00",
+ "stalls": [
+  {
+   "start": "08:57",
+   "end": "09:08",
+   "minutes": 11.2,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": false,
+ "last_loop_ct": "2026-12-07T14:59:06.249714-06:00",
+ "startup_warnings": [
+  "STARTUP: Job B started at 2026-12-07 11:31:18 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
+ ],
+ "job": "B",
+ "jobs_seen": [
+  "A",
+  "B"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-07T15:00:16.016893-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1796653800,
+  "AMD|R8": 1796653800,
+  "SHOP|R8": 1796653800,
+  "PANW|R8": 1796653800,
+  "CRWD|R8": 1796653800,
+  "MSFT|R8": 1796653800,
+  "TSLA|R8": 1796653800,
+  "MSTR|R8": 1796653800,
+  "AFRM|R8": 1796653800,
+  "UAL|R8": 1796653800,
+  "XOM|R8": 1796653800,
+  "OXY|R8": 1796653800,
+  "ARM|R8": 1796653800,
+  "LRCX|R8": 1796653800,
+  "ORCL|R8": 1796653800,
+  "ANET|R8": 1796653800,
+  "CAT|R8": 1796653800,
+  "RIOT|R8": 1796653800,
+  "RIVN|R8": 1796653800,
+  "META|R8": 1796653800
+ },
+ "job_a_complete": true,
+ "job_b_complete": true
+}
