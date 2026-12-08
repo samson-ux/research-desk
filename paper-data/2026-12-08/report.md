@@ -2,12 +2,14 @@
 
 No broker. No orders. No real money. Prices are Yahoo chart bars only.
 
-Interim report — this session is not finalized yet.
-
 Day P&L: $-7.98 (-0.843%)  |  equity $946.52 -> $938.54
 Trades: 3  wins: 1  win rate: 33%
-Rules version (day): 6  mode: LIVE-PAPER  job: A  jobs: ['A']  halted: False
+Rules version (day): 6  mode: LIVE-PAPER  job: B  jobs: ['A', 'B']  halted: False
 Open positions at report time: 0
+
+## Startup
+
+- STARTUP: Job B started at 2026-12-08 11:36:53 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows.
 
 ## Stall / missed window (no backfill)
 
@@ -15,6 +17,12 @@ Open positions at report time: 0
 - STALL: 15.0 min gap (09:22–09:37 CT) missed_windows=[]
 - STALL: 28.1 min gap (10:04–10:32 CT) missed_windows=[]
 - STALL: 21.2 min gap (10:54–11:16 CT) missed_windows=[]
+- STALL: 7.8 min gap (11:29–11:36 CT) missed_windows=[]
+- STALL: 20.2 min gap (11:50–12:11 CT) missed_windows=[]
+- STALL: 24.7 min gap (12:40–13:04 CT) missed_windows=[]
+- STALL: 25.7 min gap (13:34–14:00 CT) missed_windows=[]
+- STALL: 5.8 min gap (14:14–14:20 CT) missed_windows=[]
+- STALL: 12.2 min gap (14:34–14:46 CT) missed_windows=[]
 - missed_entry_window: False
 
 ## Trades
@@ -31,8 +39,8 @@ Open positions at report time: 0
 
 ## Cumulative paper account
 
-Sessions: 39  start $1000.00 -> $946.52  total P&L $-53.48 (-5.348%)
-Cumulative trades: 116  wins: 52  win rate: 45%
+Sessions: 40  start $1000.00 -> $938.54  total P&L $-61.46 (-6.146%)
+Cumulative trades: 119  wins: 53  win rate: 45%
 - 2026-10-08: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-09: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-12: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=4
@@ -72,12 +80,13 @@ Cumulative trades: 116  wins: 52  win rate: 45%
 - 2026-12-03: $-3.64 (-0.380%)  trades=3 wins=1  end=$955.59  rules_v=6
 - 2026-12-04: $-5.75 (-0.601%)  trades=3 wins=1  end=$949.84  rules_v=6
 - 2026-12-07: $-3.32 (-0.350%)  trades=2 wins=1  end=$946.52  rules_v=6
+- 2026-12-08: $-7.98 (-0.843%)  trades=3 wins=1  end=$938.54  rules_v=6
 
 ## Per-rule cumulative (separate buckets)
 
 - R6 EXPERIMENTAL: n=8 wins=2 wr=25%  pnl=$-2.56  avgR=-0.4665  sessions=['2026-10-15', '2026-10-19', '2026-10-20']
 - R7 EXPERIMENTAL: n=13 wins=4 wr=31%  pnl=$-2.63  avgR=-0.3701  sessions=['2026-10-15', '2026-10-16']
-- R8: n=84 wins=43 wr=51%  pnl=$-36.52  avgR=-0.1084  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07']
+- R8: n=87 wins=44 wr=51%  pnl=$-44.50  avgR=-0.1259  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08']
 - NR7 EXPERIMENTAL: n=11 wins=3 wr=27%  pnl=$-11.77  avgR=-0.3096  sessions=['2026-10-16', '2026-10-19', '2026-10-20']
 
 Paper only.
