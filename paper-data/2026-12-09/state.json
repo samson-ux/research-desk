@@ -1,27 +1,10 @@
 {
  "session_date": "2026-12-09",
  "mode": "LIVE-PAPER",
- "cash": 604.326790044807,
- "equity": 929.1403,
- "realized_pnl": -5.763112091925523,
- "positions": {
-  "PANW": {
-   "ticker": "PANW",
-   "side": "long",
-   "rule": "R8",
-   "entry_ts": 1796826960,
-   "entry_time_ct": "08:36:26",
-   "entry_price": 464.6321938934326,
-   "shares": 0.7069,
-   "notional": 328.4484978632675,
-   "stop": 450.6878266470773,
-   "target": 471.1099853515625,
-   "risk_per_share": 13.944367246355284,
-   "time_stop_min": 385,
-   "last_checked": 1796837280,
-   "reason": "gap fade: gap -2.72% (open 458.27 vs prev close 471.11), first 5m bar green; target prev close"
-  }
- },
+ "cash": 926.5049444794383,
+ "equity": 926.5049,
+ "realized_pnl": -12.033455520561668,
+ "positions": {},
  "closed": [
   {
    "ticker": "MSFT",
@@ -52,6 +35,21 @@
    "exit": 356.01908746828354,
    "shares": 0.7817,
    "notional": 281.6191770393447
+  },
+  {
+   "ticker": "PANW",
+   "side": "long",
+   "rule": "R8",
+   "pnl": -6.270343428636146,
+   "r": -0.6361133852447284,
+   "reason": "EOD_FLATTEN_1455",
+   "hold_min": 378.0,
+   "entry_time": "08:36:26",
+   "exit_time": "14:55:04",
+   "entry": 464.6321938934326,
+   "exit": 455.7619952392578,
+   "shares": 0.7069,
+   "notional": 328.4484978632675
   }
  ],
  "entries": {
@@ -67,7 +65,11 @@
  "risk_scale": 1.0,
  "reviews_done": [
   "09:32",
-  "10:32"
+  "10:32",
+  "11:32",
+  "12:32",
+  "13:32",
+  "14:32"
  ],
  "no_trigger_reviews": {},
  "hourly": [
@@ -88,41 +90,68 @@
    "open": 2,
    "trades": 1,
    "changes": 0
+  },
+  {
+   "time": "11:33",
+   "equity": 928.93,
+   "cash": 604.33,
+   "realized": -5.76,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "12:36",
+   "equity": 927.61,
+   "cash": 604.33,
+   "realized": -5.76,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "14:32",
+   "equity": 925.28,
+   "cash": 604.33,
+   "realized": -5.76,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
   }
  ],
  "last_prices": {
-  "AMD": 433.20989990234375,
-  "SHOP": 154.52000427246094,
-  "PANW": 459.489990234375,
-  "CRWD": 250.47999572753906,
-  "MSFT": 457.8900146484375,
-  "TSLA": 355.7950134277344,
-  "MSTR": 69.72000122070312,
-  "XOM": 163.7899932861328,
-  "OXY": 54.525001525878906,
-  "HOOD": 71.49500274658203,
-  "RBLX": 67.6050033569336,
-  "UBER": 60.933998107910156,
-  "SMCI": 23.549999237060547,
-  "ADBE": 210.5850067138672,
-  "RIOT": 17.614999771118164,
-  "SNOW": 293.6050109863281,
-  "WFC": 79.12000274658203,
-  "SPY": 723.219970703125,
-  "QQQ": 650.8350219726562,
-  "XLK": 159.9980010986328,
-  "XLF": 56.314998626708984,
-  "XLE": 62.939998626708984,
-  "XLV": 183.69000244140625,
-  "XLY": 116.9800033569336,
-  "XLI": 168.0399932861328,
-  "SMH": 429.9800109863281,
-  "NVDA": 132.66000366210938,
-  "AFRM": 62.47999954223633,
-  "UAL": 103.5615005493164
+  "AMD": 437.989990234375,
+  "SHOP": 154.0800018310547,
+  "PANW": 455.8900146484375,
+  "CRWD": 246.5,
+  "MSFT": 457.8500061035156,
+  "TSLA": 349.0199890136719,
+  "MSTR": 70.08999633789062,
+  "XOM": 163.35499572753906,
+  "OXY": 54.404998779296875,
+  "HOOD": 74.38999938964844,
+  "RBLX": 70.0,
+  "UBER": 61.505001068115234,
+  "SMCI": 23.8700008392334,
+  "ADBE": 208.22000122070312,
+  "RIOT": 18.895000457763672,
+  "SNOW": 292.6549987792969,
+  "WFC": 79.33999633789062,
+  "SPY": 724.4400024414062,
+  "QQQ": 653.8099975585938,
+  "XLK": 160.6750030517578,
+  "XLF": 56.20500183105469,
+  "XLE": 62.810001373291016,
+  "XLV": 183.77000427246094,
+  "XLY": 116.75,
+  "XLI": 168.5850067138672,
+  "SMH": 435.75,
+  "NVDA": 132.9600067138672,
+  "AFRM": 62.38999938964844,
+  "UAL": 106.33000183105469
  },
  "errors": 0,
- "loops": 105,
+ "loops": 231,
  "started": "2026-12-09T08:09:42.202140-06:00",
  "stalls": [
   {
@@ -154,18 +183,57 @@
    "end": "11:24",
    "minutes": 15.2,
    "missed_windows": []
+  },
+  {
+   "start": "11:29",
+   "end": "11:33",
+   "minutes": 4.0,
+   "missed_windows": []
+  },
+  {
+   "start": "11:47",
+   "end": "12:06",
+   "minutes": 18.4,
+   "missed_windows": []
+  },
+  {
+   "start": "12:26",
+   "end": "12:36",
+   "minutes": 10.1,
+   "missed_windows": []
+  },
+  {
+   "start": "12:59",
+   "end": "13:05",
+   "minutes": 6.6,
+   "missed_windows": []
+  },
+  {
+   "start": "13:24",
+   "end": "13:46",
+   "minutes": 21.5,
+   "missed_windows": []
+  },
+  {
+   "start": "14:01",
+   "end": "14:30",
+   "minutes": 29.3,
+   "missed_windows": []
   }
  ],
  "missed_entry_window": false,
- "last_loop_ct": "2026-12-09T11:29:45.153398-06:00",
- "startup_warnings": [],
- "job": "A",
+ "last_loop_ct": "2026-12-09T14:59:54.668191-06:00",
+ "startup_warnings": [
+  "STARTUP: Job B started at 2026-12-09 11:33:46 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
+ ],
+ "job": "B",
  "jobs_seen": [
-  "A"
+  "A",
+  "B"
  ],
  "yahoo_blocked": false,
  "paper_only": true,
- "last_update": "2026-12-09T11:30:45.153552-06:00",
+ "last_update": "2026-12-09T15:01:05.132974-06:00",
  "pending_setups": [],
  "seen5": {
   "NVDA|R8": 1796826600,
@@ -189,5 +257,6 @@
   "SNOW|R8": 1796826600,
   "WFC|R8": 1796826600
  },
- "job_a_complete": true
+ "job_a_complete": true,
+ "job_b_complete": true
 }

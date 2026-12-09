@@ -2,12 +2,14 @@
 
 No broker. No orders. No real money. Prices are Yahoo chart bars only.
 
-Interim report — this session is not finalized yet.
+Day P&L: $-12.03 (-1.282%)  |  equity $938.54 -> $926.50
+Trades: 3  wins: 0  win rate: 0%
+Rules version (day): 6  mode: LIVE-PAPER  job: B  jobs: ['A', 'B']  halted: False
+Open positions at report time: 0
 
-Day P&L: $-9.40 (-1.001%)  |  equity $938.54 -> $929.14
-Trades: 2  wins: 0  win rate: 0%
-Rules version (day): 6  mode: LIVE-PAPER  job: A  jobs: ['A']  halted: False
-Open positions at report time: 1
+## Startup
+
+- STARTUP: Job B started at 2026-12-09 11:33:46 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows.
 
 ## Stall / missed window (no backfill)
 
@@ -16,23 +18,30 @@ Open positions at report time: 1
 - STALL: 16.4 min gap (10:15–10:32 CT) missed_windows=[]
 - STALL: 9.4 min gap (10:46–10:55 CT) missed_windows=[]
 - STALL: 15.2 min gap (11:09–11:24 CT) missed_windows=[]
+- STALL: 4.0 min gap (11:29–11:33 CT) missed_windows=[]
+- STALL: 18.4 min gap (11:47–12:06 CT) missed_windows=[]
+- STALL: 10.1 min gap (12:26–12:36 CT) missed_windows=[]
+- STALL: 6.6 min gap (12:59–13:05 CT) missed_windows=[]
+- STALL: 21.5 min gap (13:24–13:46 CT) missed_windows=[]
+- STALL: 29.3 min gap (14:01–14:30 CT) missed_windows=[]
 - missed_entry_window: False
 
 ## Trades
 
 - 08:36:26->08:45:15  long MSFT  rule=R8  pnl=$-2.44  R=-1.07  exit=STOP  hold=9.0m
 - 08:36:26->10:38:19  long TSLA  rule=R8  pnl=$-3.32  R=-1.04  exit=STOP  hold=122.0m
+- 08:36:26->14:55:04  long PANW  rule=R8  pnl=$-6.27  R=-0.64  exit=EOD_FLATTEN_1455  hold=378.0m
 
 ## Per-rule this session
 
 | rule | experimental | trades | wins | P&L |
 |---|---|---|---|---|
-| R8 | False | 2 | 0 | -5.76 |
+| R8 | False | 3 | 0 | -12.03 |
 
 ## Cumulative paper account
 
-Sessions: 40  start $1000.00 -> $938.54  total P&L $-61.46 (-6.146%)
-Cumulative trades: 119  wins: 53  win rate: 45%
+Sessions: 41  start $1000.00 -> $926.50  total P&L $-73.50 (-7.350%)
+Cumulative trades: 122  wins: 53  win rate: 43%
 - 2026-10-08: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-09: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-12: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=4
@@ -73,12 +82,13 @@ Cumulative trades: 119  wins: 53  win rate: 45%
 - 2026-12-04: $-5.75 (-0.601%)  trades=3 wins=1  end=$949.84  rules_v=6
 - 2026-12-07: $-3.32 (-0.350%)  trades=2 wins=1  end=$946.52  rules_v=6
 - 2026-12-08: $-7.98 (-0.843%)  trades=3 wins=1  end=$938.54  rules_v=6
+- 2026-12-09: $-12.03 (-1.282%)  trades=3 wins=0  end=$926.50  rules_v=6
 
 ## Per-rule cumulative (separate buckets)
 
 - R6 EXPERIMENTAL: n=8 wins=2 wr=25%  pnl=$-2.56  avgR=-0.4665  sessions=['2026-10-15', '2026-10-19', '2026-10-20']
 - R7 EXPERIMENTAL: n=13 wins=4 wr=31%  pnl=$-2.63  avgR=-0.3701  sessions=['2026-10-15', '2026-10-16']
-- R8: n=87 wins=44 wr=51%  pnl=$-44.50  avgR=-0.1259  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08']
+- R8: n=90 wins=44 wr=49%  pnl=$-56.54  avgR=-0.1523  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08', '2026-12-09']
 - NR7 EXPERIMENTAL: n=11 wins=3 wr=27%  pnl=$-11.77  avgR=-0.3096  sessions=['2026-10-16', '2026-10-19', '2026-10-20']
 
 Paper only.
