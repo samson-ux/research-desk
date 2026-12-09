@@ -1,0 +1,193 @@
+{
+ "session_date": "2026-12-09",
+ "mode": "LIVE-PAPER",
+ "cash": 604.326790044807,
+ "equity": 929.1403,
+ "realized_pnl": -5.763112091925523,
+ "positions": {
+  "PANW": {
+   "ticker": "PANW",
+   "side": "long",
+   "rule": "R8",
+   "entry_ts": 1796826960,
+   "entry_time_ct": "08:36:26",
+   "entry_price": 464.6321938934326,
+   "shares": 0.7069,
+   "notional": 328.4484978632675,
+   "stop": 450.6878266470773,
+   "target": 471.1099853515625,
+   "risk_per_share": 13.944367246355284,
+   "time_stop_min": 385,
+   "last_checked": 1796837280,
+   "reason": "gap fade: gap -2.72% (open 458.27 vs prev close 471.11), first 5m bar green; target prev close"
+  }
+ },
+ "closed": [
+  {
+   "ticker": "MSFT",
+   "side": "long",
+   "rule": "R8",
+   "pnl": -2.4440557265380187,
+   "r": -1.0715013294319984,
+   "reason": "STOP",
+   "hold_min": 9.0,
+   "entry_time": "08:36:26",
+   "exit_time": "08:45:15",
+   "entry": 466.5031240081787,
+   "exit": 463.0319470069885,
+   "shares": 0.7041,
+   "notional": 328.4648496141586
+  },
+  {
+   "ticker": "TSLA",
+   "side": "long",
+   "rule": "R8",
+   "pnl": -3.3190563653875036,
+   "r": -1.043782018863277,
+   "reason": "STOP",
+   "hold_min": 122.0,
+   "entry_time": "08:36:26",
+   "exit_time": "10:38:19",
+   "entry": 360.2650339508056,
+   "exit": 356.01908746828354,
+   "shares": 0.7817,
+   "notional": 281.6191770393447
+  }
+ ],
+ "entries": {
+  "PANW|R8": 1,
+  "MSFT|R8": 1,
+  "TSLA|R8": 1
+ },
+ "last_stop_ts": {
+  "MSFT": 1796827500,
+  "TSLA": 1796834280
+ },
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:32",
+   "equity": 926.62,
+   "cash": 326.03,
+   "realized": -2.44,
+   "open": 2,
+   "trades": 1,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 930.41,
+   "cash": 326.03,
+   "realized": -2.44,
+   "open": 2,
+   "trades": 1,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "AMD": 433.20989990234375,
+  "SHOP": 154.52000427246094,
+  "PANW": 459.489990234375,
+  "CRWD": 250.47999572753906,
+  "MSFT": 457.8900146484375,
+  "TSLA": 355.7950134277344,
+  "MSTR": 69.72000122070312,
+  "XOM": 163.7899932861328,
+  "OXY": 54.525001525878906,
+  "HOOD": 71.49500274658203,
+  "RBLX": 67.6050033569336,
+  "UBER": 60.933998107910156,
+  "SMCI": 23.549999237060547,
+  "ADBE": 210.5850067138672,
+  "RIOT": 17.614999771118164,
+  "SNOW": 293.6050109863281,
+  "WFC": 79.12000274658203,
+  "SPY": 723.219970703125,
+  "QQQ": 650.8350219726562,
+  "XLK": 159.9980010986328,
+  "XLF": 56.314998626708984,
+  "XLE": 62.939998626708984,
+  "XLV": 183.69000244140625,
+  "XLY": 116.9800033569336,
+  "XLI": 168.0399932861328,
+  "SMH": 429.9800109863281,
+  "NVDA": 132.66000366210938,
+  "AFRM": 62.47999954223633,
+  "UAL": 103.5615005493164
+ },
+ "errors": 0,
+ "loops": 105,
+ "started": "2026-12-09T08:09:42.202140-06:00",
+ "stalls": [
+  {
+   "start": "08:58",
+   "end": "09:18",
+   "minutes": 20.7,
+   "missed_windows": []
+  },
+  {
+   "start": "09:32",
+   "end": "10:00",
+   "minutes": 28.0,
+   "missed_windows": []
+  },
+  {
+   "start": "10:15",
+   "end": "10:32",
+   "minutes": 16.4,
+   "missed_windows": []
+  },
+  {
+   "start": "10:46",
+   "end": "10:55",
+   "minutes": 9.4,
+   "missed_windows": []
+  },
+  {
+   "start": "11:09",
+   "end": "11:24",
+   "minutes": 15.2,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": false,
+ "last_loop_ct": "2026-12-09T11:29:45.153398-06:00",
+ "startup_warnings": [],
+ "job": "A",
+ "jobs_seen": [
+  "A"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-09T11:30:45.153552-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1796826600,
+  "AMD|R8": 1796826600,
+  "SHOP|R8": 1796826600,
+  "PANW|R8": 1796826600,
+  "CRWD|R8": 1796826600,
+  "MSFT|R8": 1796826600,
+  "TSLA|R8": 1796826600,
+  "MSTR|R8": 1796826600,
+  "AFRM|R8": 1796826600,
+  "UAL|R8": 1796826600,
+  "XOM|R8": 1796826600,
+  "OXY|R8": 1796826600,
+  "HOOD|R8": 1796826600,
+  "RBLX|R8": 1796826600,
+  "UBER|R8": 1796826600,
+  "SMCI|R8": 1796826600,
+  "ADBE|R8": 1796826600,
+  "RIOT|R8": 1796826600,
+  "SNOW|R8": 1796826600,
+  "WFC|R8": 1796826600
+ },
+ "job_a_complete": true
+}
