@@ -1,0 +1,205 @@
+{
+ "session_date": "2026-12-11",
+ "mode": "LIVE-PAPER",
+ "cash": 931.4026061396446,
+ "equity": 931.4026,
+ "realized_pnl": -2.8104938603554257,
+ "positions": {},
+ "closed": [
+  {
+   "ticker": "ABNB",
+   "side": "short",
+   "rule": "R8",
+   "pnl": -4.290960924637687,
+   "r": -1.040127704114555,
+   "reason": "STOP",
+   "hold_min": 56.0,
+   "entry_time": "08:35:33",
+   "exit_time": "09:38:17",
+   "entry": 187.80105677032472,
+   "exit": 190.2657097999845,
+   "shares": 1.741,
+   "notional": 326.96163983713535
+  },
+  {
+   "ticker": "MSFT",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 1.4804670642822617,
+   "r": 0.43970594072269614,
+   "reason": "TARGET",
+   "hold_min": 77.0,
+   "entry_time": "08:35:33",
+   "exit_time": "09:53:06",
+   "entry": 439.3895984344482,
+   "exit": 441.3792061004639,
+   "shares": 0.7441,
+   "notional": 326.9498001950729
+  }
+ ],
+ "entries": {
+  "MSFT|R8": 1,
+  "ABNB|R8": 1
+ },
+ "last_stop_ts": {
+  "ABNB": 1797003060
+ },
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32",
+  "11:32",
+  "12:32",
+  "13:32",
+  "14:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "10:32",
+   "equity": 931.4,
+   "cash": 931.4,
+   "realized": -2.81,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "11:32",
+   "equity": 931.4,
+   "cash": 931.4,
+   "realized": -2.81,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "12:32",
+   "equity": 931.4,
+   "cash": 931.4,
+   "realized": -2.81,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "13:32",
+   "equity": 931.4,
+   "cash": 931.4,
+   "realized": -2.81,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "14:32",
+   "equity": 931.4,
+   "cash": 931.4,
+   "realized": -2.81,
+   "open": 0,
+   "trades": 2,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 127.41999816894531,
+  "AMD": 419.8999938964844,
+  "SHOP": 161.4499969482422,
+  "PANW": 439.7699890136719,
+  "CRWD": 231.24000549316406,
+  "MSFT": 439.75,
+  "TSLA": 349.0849914550781,
+  "MSTR": 60.16999816894531,
+  "AFRM": 66.19000244140625,
+  "UAL": 113.19999694824219,
+  "XOM": 152.36500549316406,
+  "OXY": 50.130001068115234,
+  "CCL": 29.469999313354492,
+  "ADBE": 207.89999389648438,
+  "ABNB": 189.58999633789062,
+  "CVX": 198.4199981689453,
+  "HAL": 27.825000762939453,
+  "MU": 756.47998046875,
+  "AVGO": 350.8699951171875,
+  "RIOT": 16.450000762939453,
+  "SPY": 705.3699951171875,
+  "QQQ": 640.4099731445312,
+  "XLK": 156.27999877929688,
+  "XLF": 54.29999923706055,
+  "XLE": 58.83000183105469,
+  "XLV": 179.4600067138672,
+  "XLY": 115.30999755859375,
+  "XLI": 163.57000732421875,
+  "SMH": 427.31500244140625
+ },
+ "errors": 0,
+ "loops": 346,
+ "started": "2026-12-11T08:08:33.785465-06:00",
+ "stalls": [
+  {
+   "start": "08:36",
+   "end": "08:47",
+   "minutes": 11.0,
+   "missed_windows": [
+    "R8"
+   ]
+  },
+  {
+   "start": "09:01",
+   "end": "09:37",
+   "minutes": 36.5,
+   "missed_windows": []
+  },
+  {
+   "start": "10:20",
+   "end": "10:26",
+   "minutes": 6.4,
+   "missed_windows": []
+  },
+  {
+   "start": "14:49",
+   "end": "14:52",
+   "minutes": 3.9,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": true,
+ "last_loop_ct": "2026-12-11T14:59:59.120803-06:00",
+ "startup_warnings": [
+  "STARTUP: Job B started at 2026-12-11 11:31:02 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
+ ],
+ "job": "B",
+ "jobs_seen": [
+  "A",
+  "B"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-11T15:01:09.712576-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1796999400,
+  "AMD|R8": 1796999400,
+  "SHOP|R8": 1796999400,
+  "PANW|R8": 1796999400,
+  "CRWD|R8": 1796999400,
+  "MSFT|R8": 1796999400,
+  "TSLA|R8": 1796999400,
+  "MSTR|R8": 1796999400,
+  "AFRM|R8": 1796999400,
+  "UAL|R8": 1796999400,
+  "XOM|R8": 1796999400,
+  "OXY|R8": 1796999400,
+  "CCL|R8": 1796999400,
+  "ADBE|R8": 1796999400,
+  "ABNB|R8": 1796999400,
+  "CVX|R8": 1796999400,
+  "HAL|R8": 1796999400,
+  "MU|R8": 1796999400,
+  "AVGO|R8": 1796999400,
+  "RIOT|R8": 1796999400
+ },
+ "job_a_complete": true,
+ "job_b_complete": true
+}
