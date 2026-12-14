@@ -1,0 +1,181 @@
+{
+ "session_date": "2026-12-14",
+ "mode": "LIVE-PAPER",
+ "cash": 640.1916890836275,
+ "equity": 916.6092,
+ "realized_pnl": -11.81569211134628,
+ "positions": {
+  "GE": {
+   "ticker": "GE",
+   "side": "long",
+   "rule": "R8",
+   "entry_ts": 1797258900,
+   "entry_time_ct": "08:35:09",
+   "entry_price": 341.60070767211914,
+   "shares": 0.8179,
+   "notional": 279.3952188050262,
+   "stop": 336.61847011021206,
+   "target": 346.19000244140625,
+   "risk_per_share": 4.982237561907084,
+   "time_stop_min": 385,
+   "last_checked": 1797269280,
+   "reason": "gap fade: gap -1.79% (open 340.00 vs prev close 346.19), first 5m bar green; target prev close"
+  }
+ },
+ "closed": [
+  {
+   "ticker": "AFRM",
+   "side": "short",
+   "rule": "R8",
+   "pnl": -5.262293728959921,
+   "r": -1.0324802434099625,
+   "reason": "STOP",
+   "hold_min": 3.0,
+   "entry_time": "08:35:09",
+   "exit_time": "08:38:09",
+   "entry": 66.58169036483766,
+   "exit": 67.65648330798831,
+   "shares": 4.8961,
+   "notional": 325.99061419528164
+  },
+  {
+   "ticker": "RBLX",
+   "side": "short",
+   "rule": "R8",
+   "pnl": -6.553398382386359,
+   "r": -1.0260190094808186,
+   "reason": "STOP",
+   "hold_min": 15.0,
+   "entry_time": "08:35:09",
+   "exit_time": "08:50:10",
+   "entry": 72.60367938995361,
+   "exit": 74.06323359538487,
+   "shares": 4.49,
+   "notional": 325.99052046089173
+  }
+ ],
+ "entries": {
+  "AFRM|R8": 1,
+  "RBLX|R8": 1,
+  "GE|R8": 1
+ },
+ "last_stop_ts": {
+  "AFRM": 1797259080,
+  "RBLX": 1797259800
+ },
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:34",
+   "equity": 918.0,
+   "cash": 640.19,
+   "realized": -11.82,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 918.85,
+   "cash": 640.19,
+   "realized": -11.82,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 124.94000244140625,
+  "AMD": 414.6449890136719,
+  "SHOP": 162.8800048828125,
+  "PANW": 433.6600036621094,
+  "CRWD": 228.5399932861328,
+  "MSFT": 431.8900146484375,
+  "TSLA": 362.0450134277344,
+  "MSTR": 59.994998931884766,
+  "AFRM": 64.02999877929688,
+  "UAL": 109.66000366210938,
+  "XOM": 151.625,
+  "OXY": 49.57500076293945,
+  "RBLX": 70.6449966430664,
+  "MU": 765.827880859375,
+  "HAL": 26.96500015258789,
+  "DKNG": 16.149999618530273,
+  "ORCL": 99.93000030517578,
+  "JNJ": 260.0199890136719,
+  "GE": 337.9599914550781,
+  "COP": 126.56999969482422,
+  "SPY": 699.842529296875,
+  "QQQ": 635.0800170898438,
+  "XLK": 154.4199981689453,
+  "XLF": 53.75,
+  "XLE": 58.505001068115234,
+  "XLV": 178.39999389648438,
+  "XLY": 115.25,
+  "XLI": 162.42999267578125,
+  "SMH": 418.9700012207031
+ },
+ "errors": 0,
+ "loops": 159,
+ "started": "2026-12-14T08:13:12.689352-06:00",
+ "stalls": [
+  {
+   "start": "08:58",
+   "end": "09:06",
+   "minutes": 8.2,
+   "missed_windows": []
+  },
+  {
+   "start": "09:20",
+   "end": "09:33",
+   "minutes": 13.6,
+   "missed_windows": []
+  },
+  {
+   "start": "09:47",
+   "end": "10:00",
+   "minutes": 12.4,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": false,
+ "last_loop_ct": "2026-12-14T11:29:16.288822-06:00",
+ "startup_warnings": [],
+ "job": "A",
+ "jobs_seen": [
+  "A"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-14T11:30:16.288952-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1797258600,
+  "AMD|R8": 1797258600,
+  "SHOP|R8": 1797258600,
+  "PANW|R8": 1797258600,
+  "CRWD|R8": 1797258600,
+  "MSFT|R8": 1797258600,
+  "TSLA|R8": 1797258600,
+  "MSTR|R8": 1797258600,
+  "AFRM|R8": 1797258600,
+  "UAL|R8": 1797258600,
+  "XOM|R8": 1797258600,
+  "OXY|R8": 1797258600,
+  "RBLX|R8": 1797258600,
+  "MU|R8": 1797258600,
+  "HAL|R8": 1797258600,
+  "DKNG|R8": 1797258600,
+  "ORCL|R8": 1797258600,
+  "JNJ|R8": 1797258600,
+  "GE|R8": 1797258600,
+  "COP|R8": 1797258600
+ },
+ "job_a_complete": true
+}
