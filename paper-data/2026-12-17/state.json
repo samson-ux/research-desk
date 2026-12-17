@@ -1,0 +1,188 @@
+{
+ "session_date": "2026-12-17",
+ "mode": "LIVE-PAPER",
+ "cash": 646.3811329782732,
+ "equity": 920.6917,
+ "realized_pnl": -0.7312550134527633,
+ "positions": {
+  "OXY": {
+   "ticker": "OXY",
+   "side": "short",
+   "rule": "R8",
+   "entry_ts": 1797518100,
+   "entry_time_ct": "08:35:33",
+   "entry_price": 48.84556393241883,
+   "shares": 5.678,
+   "notional": 277.3451120082741,
+   "stop": 49.50432007653372,
+   "target": 48.34000015258789,
+   "risk_per_share": 0.6587561441148964,
+   "time_stop_min": 385,
+   "last_checked": 1797528120,
+   "reason": "gap fade: gap +1.76% (open 49.19 vs prev close 48.34), first 5m bar red; target prev close"
+  }
+ },
+ "closed": [
+  {
+   "ticker": "PANW",
+   "side": "short",
+   "rule": "R8",
+   "pnl": 3.246818353418034,
+   "r": 0.9403491582577582,
+   "reason": "TARGET",
+   "hold_min": 2.0,
+   "entry_time": "08:35:33",
+   "exit_time": "08:48:20",
+   "entry": 460.1148287200928,
+   "exit": 455.49762400817866,
+   "shares": 0.7032,
+   "notional": 323.5527475559693
+  },
+  {
+   "ticker": "AFRM",
+   "side": "short",
+   "rule": "R8",
+   "pnl": -3.9780733668707975,
+   "r": -1.0654780805210118,
+   "reason": "STOP",
+   "hold_min": 7.0,
+   "entry_time": "08:35:33",
+   "exit_time": "08:48:20",
+   "entry": 66.88154341506959,
+   "exit": 67.70383316802977,
+   "shares": 4.8378,
+   "notional": 323.5595307334236
+  }
+ ],
+ "entries": {
+  "PANW|R8": 1,
+  "AFRM|R8": 1,
+  "OXY|R8": 1
+ },
+ "last_stop_ts": {
+  "AFRM": 1797518520
+ },
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:33",
+   "equity": 922.65,
+   "cash": 646.38,
+   "realized": -0.73,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 921.71,
+   "cash": 646.38,
+   "realized": -0.73,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 135.76010131835938,
+  "AMD": 494.1001892089844,
+  "SHOP": 165.50999450683594,
+  "PANW": 461.0350036621094,
+  "CRWD": 240.9499969482422,
+  "MSFT": 439.6600036621094,
+  "TSLA": 376.05999755859375,
+  "MSTR": 58.66019821166992,
+  "AFRM": 68.45999908447266,
+  "UAL": 105.0,
+  "XOM": 150.1199951171875,
+  "OXY": 49.380001068115234,
+  "ORCL": 118.97000122070312,
+  "WFC": 76.83910369873047,
+  "MRK": 137.66000366210938,
+  "DVN": 39.98500061035156,
+  "SOFI": 12.614999771118164,
+  "DELL": 348.5299987792969,
+  "SMCI": 24.665000915527344,
+  "SPY": 715.3499755859375,
+  "QQQ": 663.02001953125,
+  "XLK": 163.92999267578125,
+  "XLF": 54.0099983215332,
+  "XLE": 58.56999969482422,
+  "XLV": 177.58999633789062,
+  "XLY": 115.12000274658203,
+  "XLI": 163.18499755859375,
+  "SMH": 461.2401123046875,
+  "HAL": 28.575000762939453
+ },
+ "errors": 0,
+ "loops": 96,
+ "started": "2026-12-17T08:06:36.901006-06:00",
+ "stalls": [
+  {
+   "start": "08:35",
+   "end": "08:48",
+   "minutes": 12.6,
+   "missed_windows": [
+    "R8"
+   ]
+  },
+  {
+   "start": "09:08",
+   "end": "09:33",
+   "minutes": 25.9,
+   "missed_windows": []
+  },
+  {
+   "start": "09:47",
+   "end": "10:20",
+   "minutes": 32.2,
+   "missed_windows": []
+  },
+  {
+   "start": "10:35",
+   "end": "10:56",
+   "minutes": 21.8,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": true,
+ "last_loop_ct": "2026-12-17T11:23:53.946614-06:00",
+ "startup_warnings": [],
+ "job": "A",
+ "jobs_seen": [
+  "A"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-17T11:33:31.699698-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1797517800,
+  "AMD|R8": 1797517800,
+  "SHOP|R8": 1797517800,
+  "PANW|R8": 1797517800,
+  "CRWD|R8": 1797517800,
+  "MSFT|R8": 1797517800,
+  "TSLA|R8": 1797517800,
+  "MSTR|R8": 1797517800,
+  "AFRM|R8": 1797517800,
+  "UAL|R8": 1797517800,
+  "XOM|R8": 1797517800,
+  "OXY|R8": 1797517800,
+  "HAL|R8": 1797517800,
+  "ORCL|R8": 1797517800,
+  "WFC|R8": 1797517800,
+  "MRK|R8": 1797517800,
+  "DVN|R8": 1797517800,
+  "SOFI|R8": 1797517800,
+  "DELL|R8": 1797517800,
+  "SMCI|R8": 1797517800
+ },
+ "job_a_complete": true
+}
