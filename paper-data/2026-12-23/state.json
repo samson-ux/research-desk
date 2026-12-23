@@ -1,0 +1,234 @@
+{
+ "session_date": "2026-12-23",
+ "mode": "LIVE-PAPER",
+ "cash": 934.2587254623588,
+ "equity": 934.2587,
+ "realized_pnl": 8.84812546235897,
+ "positions": {},
+ "closed": [
+  {
+   "ticker": "CRWD",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 3.343150925921661,
+   "r": 0.7502713201556132,
+   "reason": "TARGET",
+   "hold_min": 10.0,
+   "entry_time": "08:35:26",
+   "exit_time": "08:48:33",
+   "entry": 253.376625,
+   "exit": 255.99193511962892,
+   "shares": 1.2783,
+   "notional": 323.8913397375
+  },
+  {
+   "ticker": "ANET",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 5.0886474083244755,
+   "r": 0.981249485875302,
+   "reason": "TARGET",
+   "hold_min": 15.0,
+   "entry_time": "08:35:26",
+   "exit_time": "08:50:23",
+   "entry": 226.98843749999997,
+   "exit": 230.55466316986085,
+   "shares": 1.4269,
+   "notional": 323.88980146874997
+  },
+  {
+   "ticker": "MCD",
+   "side": "short",
+   "rule": "R8",
+   "pnl": 0.41632712811283284,
+   "r": 0.2687915208902093,
+   "reason": "EOD_FLATTEN_1455",
+   "hold_min": 380.0,
+   "entry_time": "08:35:26",
+   "exit_time": "14:56:51",
+   "entry": 285.15236592102053,
+   "exit": 284.7247497253418,
+   "shares": 0.9736,
+   "notional": 277.6243434607056
+  }
+ ],
+ "entries": {
+  "CRWD|R8": 1,
+  "ANET|R8": 1,
+  "MCD|R8": 1
+ },
+ "last_stop_ts": {},
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32",
+  "11:32",
+  "12:32",
+  "13:32",
+  "14:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:35",
+   "equity": 933.14,
+   "cash": 656.22,
+   "realized": 8.43,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 934.48,
+   "cash": 656.22,
+   "realized": 8.43,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "11:32",
+   "equity": 933.93,
+   "cash": 656.22,
+   "realized": 8.43,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "12:32",
+   "equity": 934.03,
+   "cash": 656.22,
+   "realized": 8.43,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "13:32",
+   "equity": 934.69,
+   "cash": 656.22,
+   "realized": 8.43,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  },
+  {
+   "time": "14:32",
+   "equity": 934.52,
+   "cash": 656.22,
+   "realized": 8.43,
+   "open": 1,
+   "trades": 2,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 140.72000122070312,
+  "AMD": 487.3699951171875,
+  "SHOP": 178.44500732421875,
+  "PANW": 496.5899963378906,
+  "CRWD": 257.04998779296875,
+  "MSFT": 460.1000061035156,
+  "TSLA": 393.9599914550781,
+  "MSTR": 61.375,
+  "AFRM": 68.93000030517578,
+  "UAL": 107.31999969482422,
+  "OXY": 51.935001373291016,
+  "ANET": 231.82000732421875,
+  "RIOT": 17.815000534057617,
+  "MCD": 284.79998779296875,
+  "GM": 90.5999984741211,
+  "ORCL": 117.83000183105469,
+  "CAT": 586.0399780273438,
+  "SMCI": 27.399999618530273,
+  "GS": 815.3900146484375,
+  "SPY": 734.4600219726562,
+  "QQQ": 677.22998046875,
+  "XLK": 166.80999755859375,
+  "XLF": 55.5099983215332,
+  "XLE": 61.529998779296875,
+  "XLV": 179.75,
+  "XLY": 118.42500305175781,
+  "XLI": 168.56500244140625,
+  "SMH": 451.8299865722656,
+  "XOM": 159.22000122070312
+ },
+ "errors": 0,
+ "loops": 347,
+ "started": "2026-12-23T08:08:47.585196-06:00",
+ "stalls": [
+  {
+   "start": "08:37",
+   "end": "08:48",
+   "minutes": 10.9,
+   "missed_windows": [
+    "R8"
+   ]
+  },
+  {
+   "start": "09:29",
+   "end": "09:35",
+   "minutes": 5.8,
+   "missed_windows": []
+  },
+  {
+   "start": "10:48",
+   "end": "11:09",
+   "minutes": 21.6,
+   "missed_windows": []
+  },
+  {
+   "start": "12:51",
+   "end": "13:06",
+   "minutes": 15.6,
+   "missed_windows": []
+  },
+  {
+   "start": "14:51",
+   "end": "14:56",
+   "minutes": 4.8,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": true,
+ "last_loop_ct": "2026-12-23T14:59:30.564870-06:00",
+ "startup_warnings": [
+  "STARTUP: Job B started at 2026-12-23 11:31:11 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
+ ],
+ "job": "B",
+ "jobs_seen": [
+  "A",
+  "B"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-23T15:00:40.207958-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1798036200,
+  "AMD|R8": 1798036200,
+  "SHOP|R8": 1798036200,
+  "PANW|R8": 1798036200,
+  "CRWD|R8": 1798036200,
+  "MSFT|R8": 1798036200,
+  "TSLA|R8": 1798036200,
+  "MSTR|R8": 1798036200,
+  "AFRM|R8": 1798036200,
+  "UAL|R8": 1798036200,
+  "XOM|R8": 1798036200,
+  "OXY|R8": 1798036200,
+  "ANET|R8": 1798036200,
+  "RIOT|R8": 1798036200,
+  "MCD|R8": 1798036200,
+  "GM|R8": 1798036200,
+  "ORCL|R8": 1798036200,
+  "CAT|R8": 1798036200,
+  "SMCI|R8": 1798036200,
+  "GS|R8": 1798036200
+ },
+ "job_a_complete": true,
+ "job_b_complete": true
+}
