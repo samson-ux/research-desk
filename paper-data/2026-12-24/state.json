@@ -1,0 +1,198 @@
+{
+ "session_date": "2026-12-24",
+ "mode": "LIVE-PAPER",
+ "cash": 935.4405178739258,
+ "equity": 935.4405,
+ "realized_pnl": 1.1818178739258272,
+ "positions": {},
+ "closed": [
+  {
+   "ticker": "TSLA",
+   "side": "short",
+   "rule": "R8",
+   "pnl": 1.1818178739258272,
+   "r": 0.30697369380461514,
+   "reason": "TARGET",
+   "hold_min": 70.0,
+   "entry_time": "08:35:07",
+   "exit_time": "09:45:18",
+   "entry": 395.6470787200928,
+   "exit": 394.2169990081787,
+   "shares": 0.8264,
+   "notional": 326.9627458542847
+  }
+ ],
+ "entries": {
+  "TSLA|R8": 1
+ },
+ "last_stop_ts": {},
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32",
+  "11:32",
+  "12:32",
+  "13:32",
+  "14:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "10:35",
+   "equity": 935.44,
+   "cash": 935.44,
+   "realized": 1.18,
+   "open": 0,
+   "trades": 1,
+   "changes": 0
+  },
+  {
+   "time": "12:33",
+   "equity": 935.44,
+   "cash": 935.44,
+   "realized": 1.18,
+   "open": 0,
+   "trades": 1,
+   "changes": 0
+  },
+  {
+   "time": "13:32",
+   "equity": 935.44,
+   "cash": 935.44,
+   "realized": 1.18,
+   "open": 0,
+   "trades": 1,
+   "changes": 0
+  },
+  {
+   "time": "14:32",
+   "equity": 935.44,
+   "cash": 935.44,
+   "realized": 1.18,
+   "open": 0,
+   "trades": 1,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "AMD": 481.1000061035156,
+  "CRWD": 259.6400146484375,
+  "MSFT": 466.6300048828125,
+  "TSLA": 393.5199890136719,
+  "MSTR": 65.9000015258789,
+  "OXY": 52.540000915527344,
+  "SPY": 740.22998046875,
+  "QQQ": 680.8400268554688,
+  "XLK": 167.55999755859375,
+  "XLF": 56.099998474121094,
+  "XLE": 62.08000183105469,
+  "XLV": 181.47999572753906,
+  "XLY": 119.01000213623047,
+  "XLI": 169.66000366210938,
+  "SMH": 448.6499938964844,
+  "NVDA": 141.8300018310547,
+  "SHOP": 179.99000549316406,
+  "PANW": 500.95001220703125,
+  "AFRM": 68.81999969482422,
+  "UAL": 108.29000091552734,
+  "XOM": 160.0399932861328
+ },
+ "errors": 0,
+ "loops": 182,
+ "started": "2026-12-24T08:11:27.612888-06:00",
+ "stalls": [
+  {
+   "start": "08:37",
+   "end": "08:43",
+   "minutes": 6.1,
+   "missed_windows": [
+    "R8"
+   ]
+  },
+  {
+   "start": "08:58",
+   "end": "09:05",
+   "minutes": 6.9,
+   "missed_windows": []
+  },
+  {
+   "start": "09:20",
+   "end": "09:38",
+   "minutes": 18.1,
+   "missed_windows": []
+  },
+  {
+   "start": "09:52",
+   "end": "10:11",
+   "minutes": 19.0,
+   "missed_windows": []
+  },
+  {
+   "start": "10:25",
+   "end": "10:35",
+   "minutes": 10.4,
+   "missed_windows": []
+  },
+  {
+   "start": "11:05",
+   "end": "11:57",
+   "minutes": 51.8,
+   "missed_windows": []
+  },
+  {
+   "start": "12:08",
+   "end": "12:33",
+   "minutes": 25.1,
+   "missed_windows": []
+  },
+  {
+   "start": "12:48",
+   "end": "13:28",
+   "minutes": 40.3,
+   "missed_windows": []
+  },
+  {
+   "start": "13:52",
+   "end": "14:23",
+   "minutes": 30.5,
+   "missed_windows": []
+  },
+  {
+   "start": "14:37",
+   "end": "14:58",
+   "minutes": 21.1,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": true,
+ "last_loop_ct": "2026-12-24T14:59:25.059619-06:00",
+ "startup_warnings": [
+  "STARTUP: Job B started at 2026-12-24 11:57:24 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
+ ],
+ "job": "B",
+ "jobs_seen": [
+  "A",
+  "B"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-24T15:00:31.848155-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1798122600,
+  "AMD|R8": 1798122600,
+  "SHOP|R8": 1798122600,
+  "PANW|R8": 1798122600,
+  "CRWD|R8": 1798122600,
+  "MSFT|R8": 1798122600,
+  "TSLA|R8": 1798122600,
+  "MSTR|R8": 1798122600,
+  "AFRM|R8": 1798122600,
+  "UAL|R8": 1798122600,
+  "XOM|R8": 1798122600,
+  "OXY|R8": 1798122600
+ },
+ "job_a_complete": true,
+ "job_b_complete": true
+}
