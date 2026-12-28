@@ -1,0 +1,214 @@
+{
+ "session_date": "2026-12-28",
+ "mode": "LIVE-PAPER",
+ "cash": 947.4695919039507,
+ "equity": 947.4696,
+ "realized_pnl": 12.029091903950604,
+ "positions": {},
+ "closed": [
+  {
+   "ticker": "NVDA",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 5.374120979624951,
+   "r": 1.1492262940782219,
+   "reason": "TARGET",
+   "hold_min": 326.0,
+   "entry_time": "08:35:59",
+   "exit_time": "14:01:48",
+   "entry": 139.4696938934326,
+   "exit": 141.75908683013915,
+   "shares": 2.3474,
+   "notional": 327.3911594454437
+  },
+  {
+   "ticker": "AMD",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 4.284587056970266,
+   "r": 0.7443554887005166,
+   "reason": "TARGET",
+   "hold_min": 358.0,
+   "entry_time": "08:35:59",
+   "exit_time": "14:33:48",
+   "entry": 474.6472086639404,
+   "exit": 480.8594561004639,
+   "shares": 0.6897,
+   "notional": 327.36417981551966
+  },
+  {
+   "ticker": "UAL",
+   "side": "long",
+   "rule": "R8",
+   "pnl": 2.370383867355386,
+   "r": 0.81909244358419,
+   "reason": "EOD_FLATTEN_1455",
+   "hold_min": 380.0,
+   "entry_time": "08:35:59",
+   "exit_time": "14:55:48",
+   "entry": 106.88341683197021,
+   "exit": 107.78607633972169,
+   "shares": 2.626,
+   "notional": 280.67585260075373
+  }
+ ],
+ "entries": {
+  "NVDA|R8": 1,
+  "AMD|R8": 1,
+  "UAL|R8": 1
+ },
+ "last_stop_ts": {},
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32",
+  "11:32",
+  "12:32",
+  "13:32",
+  "14:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:35",
+   "equity": 937.42,
+   "cash": 0.01,
+   "realized": 0.0,
+   "open": 3,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 934.74,
+   "cash": 0.01,
+   "realized": 0.0,
+   "open": 3,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "11:32",
+   "equity": 937.41,
+   "cash": 0.01,
+   "realized": 0.0,
+   "open": 3,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "12:32",
+   "equity": 939.24,
+   "cash": 0.01,
+   "realized": 0.0,
+   "open": 3,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "13:32",
+   "equity": 943.96,
+   "cash": 0.01,
+   "realized": 0.0,
+   "open": 3,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "14:32",
+   "equity": 947.94,
+   "cash": 332.77,
+   "realized": 5.37,
+   "open": 2,
+   "trades": 1,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 141.8699951171875,
+  "AMD": 484.3999938964844,
+  "SHOP": 175.0500030517578,
+  "PANW": 500.1000061035156,
+  "CRWD": 259.260009765625,
+  "MSFT": 463.6700134277344,
+  "TSLA": 385.68499755859375,
+  "MSTR": 63.630001068115234,
+  "AFRM": 68.4000015258789,
+  "UAL": 108.12000274658203,
+  "XOM": 161.38999938964844,
+  "OXY": 53.04999923706055,
+  "ARM": 187.125,
+  "MRVL": 162.0399932861328,
+  "RIOT": 18.149999618530273,
+  "HOOD": 73.83999633789062,
+  "RIVN": 12.699999809265137,
+  "ORCL": 117.69000244140625,
+  "AAL": 12.25,
+  "SOFI": 13.155500411987305,
+  "SPY": 738.719970703125,
+  "QQQ": 678.7000122070312,
+  "XLK": 167.35000610351562,
+  "XLF": 55.999000549316406,
+  "XLE": 62.310001373291016,
+  "XLV": 181.35000610351562,
+  "XLY": 118.52999877929688,
+  "XLI": 169.6699981689453,
+  "SMH": 451.8699951171875
+ },
+ "errors": 0,
+ "loops": 340,
+ "started": "2026-12-28T08:09:43.775158-06:00",
+ "stalls": [
+  {
+   "start": "08:52",
+   "end": "09:34",
+   "minutes": 42.0,
+   "missed_windows": []
+  },
+  {
+   "start": "09:48",
+   "end": "10:07",
+   "minutes": 19.0,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": false,
+ "last_loop_ct": "2026-12-28T14:59:39.342401-06:00",
+ "startup_warnings": [
+  "STARTUP: Job B started at 2026-12-28 11:32:39 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows."
+ ],
+ "job": "B",
+ "jobs_seen": [
+  "A",
+  "B"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-28T15:00:49.140412-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1798468200,
+  "AMD|R8": 1798468200,
+  "SHOP|R8": 1798468200,
+  "PANW|R8": 1798468200,
+  "CRWD|R8": 1798468200,
+  "MSFT|R8": 1798468200,
+  "TSLA|R8": 1798468200,
+  "MSTR|R8": 1798468200,
+  "AFRM|R8": 1798468200,
+  "UAL|R8": 1798468200,
+  "XOM|R8": 1798468200,
+  "OXY|R8": 1798468200,
+  "ARM|R8": 1798468200,
+  "MRVL|R8": 1798468200,
+  "RIOT|R8": 1798468200,
+  "HOOD|R8": 1798468200,
+  "RIVN|R8": 1798468200,
+  "ORCL|R8": 1798468200,
+  "AAL|R8": 1798468200,
+  "SOFI|R8": 1798468200
+ },
+ "job_a_complete": true,
+ "job_b_complete": true
+}
