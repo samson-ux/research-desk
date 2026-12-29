@@ -2,34 +2,39 @@
 
 No broker. No orders. No real money. Prices are Yahoo chart bars only.
 
-Interim report — this session is not finalized yet.
+Day P&L: $-8.06 (-0.850%)  |  equity $947.47 -> $939.41
+Trades: 3  wins: 0  win rate: 0%
+Rules version (day): 6  mode: LIVE-PAPER  job: B  jobs: ['A', 'B']  halted: False
+Open positions at report time: 0
 
-Day P&L: $-4.26 (-0.449%)  |  equity $947.47 -> $943.21
-Trades: 0  wins: 0  win rate: 0%
-Rules version (day): 6  mode: LIVE-PAPER  job: A  jobs: ['A']  halted: False
-Open positions at report time: 3
+## Startup
+
+- STARTUP: Job B started at 2026-12-29 11:32:15 CST, after its entry window opened at 11:25 CT. No backfill of missed entry windows.
 
 ## Stall / missed window (no backfill)
 
 - STALL: 3.1 min gap (08:17–08:21 CT) missed_windows=[]
 - STALL: 7.5 min gap (08:52–08:59 CT) missed_windows=[]
 - STALL: 5.3 min gap (10:23–10:29 CT) missed_windows=[]
+- STALL: 3.0 min gap (11:29–11:32 CT) missed_windows=[]
 - missed_entry_window: False
 
 ## Trades
 
-None.
+- 08:35:11->14:55:25  long AMD  rule=R8  pnl=$-4.95  R=-0.79  exit=EOD_FLATTEN_1455  hold=380.0m
+- 08:35:11->14:55:25  short CRWD  rule=R8  pnl=$-0.94  R=-0.14  exit=EOD_FLATTEN_1455  hold=380.0m
+- 08:35:11->14:55:25  long TXN  rule=R8  pnl=$-2.17  R=-0.74  exit=EOD_FLATTEN_1455  hold=380.0m
 
 ## Per-rule this session
 
 | rule | experimental | trades | wins | P&L |
 |---|---|---|---|---|
-| R8 | False | 0 | 0 | 0.00 |
+| R8 | False | 3 | 0 | -8.06 |
 
 ## Cumulative paper account
 
-Sessions: 53  start $1000.00 -> $947.47  total P&L $-52.53 (-5.253%)
-Cumulative trades: 155  wins: 73  win rate: 47%
+Sessions: 54  start $1000.00 -> $939.41  total P&L $-60.59 (-6.059%)
+Cumulative trades: 158  wins: 73  win rate: 46%
 - 2026-10-08: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-09: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=3
 - 2026-10-12: $+0.00 (+0.000%)  trades=0 wins=0  end=$1000.00  rules_v=4
@@ -83,12 +88,13 @@ Cumulative trades: 155  wins: 73  win rate: 47%
 - 2026-12-23: $+8.85 (+0.956%)  trades=3 wins=3  end=$934.26  rules_v=6
 - 2026-12-24: $+1.18 (+0.127%)  trades=1 wins=1  end=$935.44  rules_v=6
 - 2026-12-28: $+12.03 (+1.286%)  trades=3 wins=3  end=$947.47  rules_v=6
+- 2026-12-29: $-8.06 (-0.851%)  trades=3 wins=0  end=$939.41  rules_v=6
 
 ## Per-rule cumulative (separate buckets)
 
 - R6 EXPERIMENTAL: n=8 wins=2 wr=25%  pnl=$-2.56  avgR=-0.4665  sessions=['2026-10-15', '2026-10-19', '2026-10-20']
 - R7 EXPERIMENTAL: n=13 wins=4 wr=31%  pnl=$-2.63  avgR=-0.3701  sessions=['2026-10-15', '2026-10-16']
-- R8: n=123 wins=64 wr=52%  pnl=$-35.57  avgR=-0.0662  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-28']
+- R8: n=126 wins=64 wr=51%  pnl=$-43.63  avgR=-0.0779  sessions=['2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-28', '2026-12-29']
 - NR7 EXPERIMENTAL: n=11 wins=3 wr=27%  pnl=$-11.77  avgR=-0.3096  sessions=['2026-10-16', '2026-10-19', '2026-10-20']
 
 Paper only.
