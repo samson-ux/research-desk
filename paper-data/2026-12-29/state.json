@@ -1,0 +1,179 @@
+{
+ "session_date": "2026-12-29",
+ "mode": "LIVE-PAPER",
+ "cash": 3.568054961533562e-05,
+ "equity": 943.2116,
+ "realized_pnl": 0.0,
+ "positions": {
+  "AMD": {
+   "ticker": "AMD",
+   "side": "long",
+   "rule": "R8",
+   "entry_ts": 1798554900,
+   "entry_time_ct": "08:35:11",
+   "entry_price": 482.19767390441893,
+   "shares": 0.6877,
+   "notional": 331.6073403440689,
+   "stop": 473.0638215201242,
+   "target": 484.1300048828125,
+   "risk_per_share": 9.133852384294755,
+   "time_stop_min": 385,
+   "last_checked": 1798565280,
+   "reason": "gap fade: gap -1.42% (open 477.25 vs prev close 484.13), first 5m bar green; target prev close"
+  },
+  "CRWD": {
+   "ticker": "CRWD",
+   "side": "short",
+   "rule": "R8",
+   "entry_ts": 1798554900,
+   "entry_time_ct": "08:35:11",
+   "entry_price": 261.68909732055664,
+   "shares": 1.2672,
+   "notional": 331.6124241246094,
+   "stop": 267.09368912833077,
+   "target": 259.2799987792969,
+   "risk_per_share": 5.404591807774125,
+   "time_stop_min": 385,
+   "last_checked": 1798565220,
+   "reason": "gap fade: gap +1.56% (open 263.33 vs prev close 259.28), first 5m bar red; target prev close"
+  },
+  "TXN": {
+   "ticker": "TXN",
+   "side": "long",
+   "rule": "R8",
+   "entry_ts": 1798554900,
+   "entry_time_ct": "08:35:11",
+   "entry_price": 293.10146406555174,
+   "shares": 0.9698,
+   "notional": 284.2497998507721,
+   "stop": 290.0848868233817,
+   "target": 295.19000244140625,
+   "risk_per_share": 3.016577242170058,
+   "time_stop_min": 385,
+   "last_checked": 1798565280,
+   "reason": "gap fade: gap -1.22% (open 291.60 vs prev close 295.19), first 5m bar green; target prev close"
+  }
+ },
+ "closed": [],
+ "entries": {
+  "AMD|R8": 1,
+  "CRWD|R8": 1,
+  "TXN|R8": 1
+ },
+ "last_stop_ts": {},
+ "halted": false,
+ "risk_scale": 1.0,
+ "reviews_done": [
+  "09:32",
+  "10:32"
+ ],
+ "no_trigger_reviews": {},
+ "hourly": [
+  {
+   "time": "09:32",
+   "equity": 948.05,
+   "cash": 0.0,
+   "realized": 0.0,
+   "open": 3,
+   "trades": 0,
+   "changes": 0
+  },
+  {
+   "time": "10:32",
+   "equity": 941.8,
+   "cash": 0.0,
+   "realized": 0.0,
+   "open": 3,
+   "trades": 0,
+   "changes": 0
+  }
+ ],
+ "last_prices": {
+  "NVDA": 140.21009826660156,
+  "AMD": 478.9049987792969,
+  "PANW": 509.2149963378906,
+  "MSFT": 460.5199890136719,
+  "TSLA": 385.3900146484375,
+  "MSTR": 62.6505012512207,
+  "TXN": 293.510009765625,
+  "INTC": 57.625,
+  "RIVN": 12.859999656677246,
+  "PYPL": 56.64500045776367,
+  "SPY": 735.8200073242188,
+  "QQQ": 676.1699829101562,
+  "XLK": 166.33999633789062,
+  "XLF": 55.90399932861328,
+  "XLE": 62.98500061035156,
+  "XLY": 118.2699966430664,
+  "XLI": 169.0800018310547,
+  "SMH": 445.5299987792969,
+  "SHOP": 176.17999267578125,
+  "CRWD": 263.57501220703125,
+  "AFRM": 67.72000122070312,
+  "UAL": 107.52999877929688,
+  "XOM": 162.92999267578125,
+  "OXY": 53.5526008605957,
+  "ANET": 233.55999755859375,
+  "GE": 353.69000244140625,
+  "WFC": 79.69000244140625,
+  "HD": 329.5299987792969,
+  "XLV": 181.41000366210938
+ },
+ "errors": 0,
+ "loops": 177,
+ "started": "2026-12-29T08:05:35.834693-06:00",
+ "stalls": [
+  {
+   "start": "08:17",
+   "end": "08:21",
+   "minutes": 3.1,
+   "missed_windows": []
+  },
+  {
+   "start": "08:52",
+   "end": "08:59",
+   "minutes": 7.5,
+   "missed_windows": []
+  },
+  {
+   "start": "10:23",
+   "end": "10:29",
+   "minutes": 5.3,
+   "missed_windows": []
+  }
+ ],
+ "missed_entry_window": false,
+ "last_loop_ct": "2026-12-29T11:29:14.149347-06:00",
+ "startup_warnings": [],
+ "job": "A",
+ "jobs_seen": [
+  "A"
+ ],
+ "yahoo_blocked": false,
+ "paper_only": true,
+ "last_update": "2026-12-29T11:30:14.149566-06:00",
+ "pending_setups": [],
+ "seen5": {
+  "NVDA|R8": 1798554600,
+  "AMD|R8": 1798554600,
+  "SHOP|R8": 1798554600,
+  "PANW|R8": 1798554600,
+  "CRWD|R8": 1798554600,
+  "MSFT|R8": 1798554600,
+  "TSLA|R8": 1798554600,
+  "MSTR|R8": 1798554600,
+  "AFRM|R8": 1798554600,
+  "UAL|R8": 1798554600,
+  "XOM|R8": 1798554600,
+  "OXY|R8": 1798554600,
+  "TXN|R8": 1798554600,
+  "INTC|R8": 1798554600,
+  "RIVN|R8": 1798554600,
+  "PYPL|R8": 1798554600,
+  "ANET|R8": 1798554600,
+  "GE|R8": 1798554600,
+  "WFC|R8": 1798554600,
+  "HD|R8": 1798554600
+ },
+ "job_a_complete": true
+}
